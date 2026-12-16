@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>학습 일정 관리</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>학습 일정 관리</h1>
+    <form id="schedule-form">
+      <label for="schedule-title">일정 제목</label>
+      <div class="input-row">
+        <input id="schedule-title" type="text" placeholder="예: 수학 문제집 3쪽">
+        <button type="submit">추가</button>
+      </div>
+    </form>
+    <section aria-labelledby="list-heading">
+      <h2 id="list-heading">공부할 일</h2>
+      <p id="empty-message">등록된 일정이 없습니다.</p>
+      <ul id="schedules"></ul>
+    </section>
+  </main>
+</body>
+</html>
